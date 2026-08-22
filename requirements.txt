@@ -1,0 +1,6 @@
+numpy
+sympy
+qiskit==1.0.2
+qiskit-aer==0.13.3
+qiskit-algorithms==0.3.0
+qiskit-optimization==0.6.1
