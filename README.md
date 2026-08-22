@@ -1,4 +1,5 @@
 # Tested Not Assumed — Case Study Code and Data
+[![DOI](https://zenodo.org/badge/1343017326.svg)](https://doi.org/10.5281/zenodo.22059921)
 
 Code to reproduce the two worked case studies in *"Tested Not Assumed: Evaluating
 Quantum-Advantage Claims in Creative AI"* (Tables 1 and 2).
