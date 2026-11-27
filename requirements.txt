@@ -1,5 +1,10 @@
-numpy
+numpy<2
+scipy
 sympy
+pandas
+matplotlib
+networkx
+pypdf
 qiskit==1.0.2
 qiskit-aer==0.13.3
 qiskit-algorithms==0.3.0

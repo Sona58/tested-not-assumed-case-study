@@ -1,0 +1,3 @@
+id,year,title,pdf_url,note
+zenodo.10113095,2023,Quantum Circuit Design using Genetic Algorithm for Melody Generation with Quantum Computing,https://zenodo.org/records/10113095/files/cmmr2023_3c-P3.pdf,open-access CMMR 2023 paper (URL seen in search results)
+mdpi.app13042401,2023,Generative music with partitioned quantum cellular automata (Miranda and Shaji),https://www.mdpi.com/2076-3417/13/4/2401/pdf,DOI 10.3390/app13042401; PDF URL pattern not verified - excluded automatically if download fails
