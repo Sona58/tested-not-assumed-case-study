@@ -1,4 +1,4 @@
-# Tested Not Assumed — code, data and validation materials
+# Tested Not Assumed — Case Study Code and Data
 
 [![DOI](https://zenodo.org/badge/1343017326.svg)](https://doi.org/10.5281/zenodo.22059921)
 
