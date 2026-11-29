@@ -98,4 +98,4 @@ if __name__ == "__main__":
               f"{r['grover_norm'] / r['bt_mean']:>12.2f}")
 
     os.makedirs("results", exist_ok=True)
-    json.dump(rows, open("results/csp_scaling.json", "w"), indent=1)
+    with open("results/csp_scaling.json", "w") as f: json.dump(rows, f, indent=1)

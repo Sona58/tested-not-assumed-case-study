@@ -1,5 +1,0 @@
-﻿d= 5 N= 3125 K= 81 pct= 2.592
-Grover iterations: 5
-classical expected calls: 38.58024691358025
-backtracking mean calls: 12.26 range 5 34
-Grover normalized cost (iterations * d): 25

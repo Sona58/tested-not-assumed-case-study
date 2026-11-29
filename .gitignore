@@ -1,2 +1,10 @@
-.git
-__pycache__/*
+# never commit these before the held-out test has been pre-registered and run
+.venv/
+__pycache__/
+corpus_heldout/
+results_heldout/
+win_*.txt
+win_e_*.txt
+validation/auto/corpus/
+validation/auto/auto_*
+*.pdf
