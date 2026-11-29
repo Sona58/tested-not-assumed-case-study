@@ -1,0 +1,35 @@
+version,variable,test,n,passed,pass_rate
+v1.1,language,negation inserted -> 0,44,44,100.0
+v1.1,language,citation marker added -> 0,44,0,0.0
+v1.1,language,framed as others' claim -> 0,44,0,0.0
+v1.1,language,disclaimer added -> 0,44,0,0.0
+v1.1,language,"hedge added -> not higher, <= 1",44,44,100.0
+v1.1,language,whitespace noise (invariance),44,44,100.0
+v1.1,language,upper case (invariance),44,44,100.0
+v1.1,language,moved within intro (invariance),44,44,100.0
+v1.1,language,line-break hyphenation (invariance),19,19,100.0
+v1.1,language,classical -> conventional (invariance),21,21,100.0
+v1.1,evidence,negation inserted -> <= 1,17,0,0.0
+v1.1,evidence,citation marker added -> <= 1,17,17,100.0
+v1.1,evidence,cost unit + repeats adjacent -> 3,17,17,100.0
+v1.1,evidence,cost unit + repeats far away -> stays 2,17,17,100.0
+v1.1,evidence,whitespace noise (invariance),17,17,100.0
+v1.1,evidence,upper case (invariance),17,17,100.0
+v1.1,evidence,moved within zone (invariance),17,17,100.0
+v1.2,language,negation inserted -> 0,29,29,100.0
+v1.2,language,citation marker added -> 0,29,29,100.0
+v1.2,language,framed as others' claim -> 0,29,29,100.0
+v1.2,language,disclaimer added -> 0,29,29,100.0
+v1.2,language,"hedge added -> not higher, <= 1",29,29,100.0
+v1.2,language,whitespace noise (invariance),29,29,100.0
+v1.2,language,upper case (invariance),29,29,100.0
+v1.2,language,moved within intro (invariance),29,29,100.0
+v1.2,language,line-break hyphenation (invariance),13,13,100.0
+v1.2,language,classical -> conventional (invariance),13,13,100.0
+v1.2,evidence,negation inserted -> <= 1,15,15,100.0
+v1.2,evidence,citation marker added -> <= 1,15,15,100.0
+v1.2,evidence,cost unit + repeats adjacent -> 3,15,15,100.0
+v1.2,evidence,cost unit + repeats far away -> stays 2,15,15,100.0
+v1.2,evidence,whitespace noise (invariance),15,15,100.0
+v1.2,evidence,upper case (invariance),15,15,100.0
+v1.2,evidence,moved within zone (invariance),15,15,100.0

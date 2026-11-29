@@ -17,3 +17,17 @@ SHA-256 of every PDF, raw API pages).
 | `build_corpus.py`, `fetch_fulltext.py` | corpus construction and text extraction |
 | `robustness.py` | 10-specification stability analysis and lexicon jackknife |
 | `seed_papers.csv`, `expected_exclusions.csv`, `extra_sources.csv` | recall check, negative controls, supplementary sources |
+
+## Version 1.2 and the held-out test (new)
+v1.1 (`lexicon.py`, `coder.py`) is frozen exactly as pre-registered for run 1. v1.2 was derived from the audit of run 1 and must be tested on papers that were not in run 1.
+
+| File | Role |
+|---|---|
+| `lexicon_v12.py`, `coder_v12.py` | proposed v1.2 rules and coder (own-work requirement, disclaimer/negation filters for both variables, named baselines in explicit claims, garbled-sentence filter, domain-density gate) |
+| `latex_source.py`, `fetch_source.py` | parse arXiv LaTeX sources into section zones and tables; table-based "structural evidence" (independent feature source) |
+| `metamorphic_tests.py` | metamorphic verification on real sentences (expected outcomes fixed by construction); `metamorphic_results.csv` holds the run-1 results |
+| `build_corpus_heldout.py` | held-out corpus: wider query, run-1 records excluded, seed 2027 |
+| `run_heldout.py` | evaluates v1.2 against the pre-specified criteria C1-C4 (never changes a threshold) |
+| `selftest_heldout.py` | plumbing test on a synthetic corpus (not results) |
+| `HELDOUT_PROTOCOL.md` | the protocol to deposit with a time stamp BEFORE the held-out run |
+| `audit_*.csv` | the authors' audit of run 1 (the only human-judgement step; labels are public) |

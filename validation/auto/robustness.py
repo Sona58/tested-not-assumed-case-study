@@ -15,6 +15,9 @@ from irr_analysis import boot_ci, matrix, pair_stats
 from coder import Coder
 from lexicon import LEXICON
 
+CODER_CLS = Coder       # run_heldout.py sets these to CoderV12 / LEXICON_V12
+LEX = LEXICON
+
 VARIANTS = {
     "default": {},
     "baseline_strict": dict(baseline_scope="strict"),
@@ -31,7 +34,7 @@ VARS = [("primary_category", "nominal"), ("comparative_language", "ordinal"), ("
 
 
 def code_all(docs, cfg=None, lex=None):
-    c = Coder(lex=lex, cfg=cfg)
+    c = CODER_CLS(lex=lex or LEX, cfg=cfg)
     return [c.code(d) for d in docs]
 
 
@@ -54,9 +57,9 @@ def stability(docs):
 def jackknife(docs):
     base = {r["paper_id"]: r for r in code_all(docs)}
     fragile, rows = {}, []
-    for g, pats in LEXICON.items():
+    for g, pats in LEX.items():
         for i, p in enumerate(pats):
-            lex = copy.deepcopy(LEXICON); del lex[g][i]
+            lex = copy.deepcopy(LEX); del lex[g][i]
             ch = dict(lang=0, ev=0, slip=0)
             for r in code_all(docs, lex=lex):
                 b = base[r["paper_id"]]

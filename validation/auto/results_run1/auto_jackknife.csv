@@ -1,0 +1,92 @@
+group,pattern,lang,ev,slip
+adv_term,\bspeed-?\s?ups?\b,3,0,3
+adv_term,\bspeed advantage\b,0,0,0
+adv_term,\bquantum advantage\b,0,0,0
+adv_term,\bquantum supremacy\b,1,0,0
+adv_term,\bout-?perform\w*,1,0,1
+adv_term,\bfaster than\b,2,0,2
+adv_term,\bmore efficient than\b,0,0,0
+adv_term,\bbetter than\b,0,0,0
+adv_term,\bsuperior (to|performance)\b,2,0,1
+adv_term,\badvantage over\b,0,0,0
+adv_term,\bquantum parallelism\b,0,0,0
+adv_term,\b(exponential|quadratic|polynomial)(ly)? (speed-?up|faster|advantage|improvement)\b,0,0,0
+adv_term,\bproven (speed-?up|advantage)\b,0,0,0
+comparator,\bclassical\b,0,0,0
+comparator,\bconventional\b,0,0,0
+comparator,\btraditional\b,0,0,0
+comparator,\bbaselines?\b,0,0,0
+comparator,\bstate[- ]of[- ]the[- ]art\b,0,0,0
+comparator,\bnon-quantum\b,0,0,0
+comparator,\bdigital computers?\b,0,0,0
+hedge,\b(may|might|could|would|potential(ly)?|promis\w+|future|in principle|theoretical(ly)?|possible|possibility)\b,0,0,0
+hedge,\b(aim\w*|hope\w*|envisag\w*|expect\w*|anticipat\w*|suggest\w*)\b,0,0,0
+negation,\b(not|no|never|neither|nor|cannot|without|fail\w*)\b,2,0,2
+negation,n't\b,0,0,0
+negation,\brather than\b,0,0,0
+own_result,\b(our|the proposed) (method|approach|algorithm|system|model|circuit|framework|implementation|results?)\b,0,0,0
+own_result,\bwe (show|demonstrate|find|found|observe\w*|achiev\w*|obtain\w*|report|confirm|measure\w*|compare\w*)\b,0,0,0
+own_result,\b(results?|experiments?) (show|demonstrate|indicate|reveal|confirm|suggest)\b,0,0,0
+baseline_named,\bsimulated annealing\b,0,0,0
+baseline_named,\btabu\b,0,0,0
+baseline_named,\bgenetic algorithms?\b,0,0,0
+baseline_named,\bgreedy\b,0,0,0
+baseline_named,\bbacktracking\b,0,0,0
+baseline_named,\bconstraint (programming|satisfaction|solver)\b,0,0,0
+baseline_named,\bSAT solvers?\b,0,0,0
+baseline_named,\bbranch[- ]and[- ]bound\b,0,0,0
+baseline_named,\bgurobi\b,0,0,0
+baseline_named,\bcplex\b,0,0,0
+baseline_named,\bdynamic programming\b,0,0,0
+baseline_named,\bhill[- ]climb\w*,0,0,0
+baseline_named,\bparticle swarm\b,0,0,0
+baseline_named,\bant colony\b,0,0,0
+baseline_named,\bmarkov (chain|model)s?\b,0,3,1
+baseline_named,\bLSTMs?\b,0,0,0
+baseline_named,\bRNNs?\b,0,0,0
+baseline_named,\btransformers?\b,0,0,0
+baseline_named,\bGANs?\b,0,0,0
+baseline_named,\bVAEs?\b,0,0,0
+baseline_named,\bconvolutional neural\b,0,0,0
+baseline_generic,\bclassical (method|algorithm|solver|heuristic|counterpart|baseline|approach|computer|neural network|machine learning|model)s?\b,0,7,5
+baseline_naive,\brandom (sampling|search|guess\w*|baseline|assignment|selection|choice)\b,0,0,0
+baseline_naive,\buniform(ly)? random\b,0,1,0
+baseline_naive,\bnaive\b,0,0,0
+baseline_naive,\bbrute[- ]force\b,0,0,0
+baseline_naive,\bexhaustive (search|enumeration)\b,0,0,0
+comparison_cue,\bcompar\w+,0,3,2
+comparison_cue,\bversus\b,0,0,0
+comparison_cue,\bvs\.?\b,0,0,0
+comparison_cue,\bagainst\b,0,0,0
+comparison_cue,\bbaselines?\b,0,1,1
+comparison_cue,\bbenchmark\w*,0,0,0
+comparison_cue,\brelative to\b,0,0,0
+comparison_cue,\bout-?perform\w*,0,0,0
+comparison_cue,\bthan\b,0,2,0
+cite_marker,"\[\d+(?:[,\u2013-]\s*\d+)*\]",0,1,1
+cite_marker,\bet al\.,0,1,1
+cite_marker,"\((?:[A-Z][A-Za-z-]+(?: and [A-Z][A-Za-z-]+)?,? \d{4}[a-z]?)\)",0,0,0
+complexity_arg,\bO\s?\(\s?(√|sqrt),0,0,0
+complexity_arg,\bquadratic(ally)? (speed-?up|faster),0,1,0
+complexity_arg,\bproven (speed-?up|advantage),0,0,0
+complexity_arg,\bexponential speed-?up,0,0,0
+complexity_arg,(√|sqrt)\s?\(?N\)?,0,5,0
+cost_unit,\b(oracle|function|objective|circuit|energy) (calls?|queries|evaluations?)\b,0,0,0
+cost_unit,\bnumber of (queries|shots|iterations|gates|circuit evaluations|function evaluations|oracle calls)\b,0,0,0
+cost_unit,\b(wall[- ]?clock|runtime|run time|CPU time|execution time|time[- ]to[- ]solution|computation(al)? time|training time)\b,0,0,0
+cost_unit,\b(gate count|circuit depth|CNOT count)\b,0,0,0
+cost_unit,\bFLOPs?\b,0,0,0
+cost_unit,\b(elementary|basic) (checks?|operations?|steps?)\b,0,0,0
+cost_unit,"\b\d[\d,]* shots\b",0,0,0
+repeat,\b(averag\w+|mean) (over|of) \d+,0,0,0
+repeat,\b\d+ (independent |random |different |fixed )?(runs|trials|seeds|repetitions|repeats|experiments|orderings|restarts|initiali[sz]ations)\b,0,0,0
+repeat,\b(fixed|different|multiple|independent) (random )?seeds?\b,0,0,0
+repeat,\bseeded\b,0,0,0
+repeat,\brepeated (for|across|over) \d+,0,0,0
+repeat,\b(standard deviation|std\.? ?dev|confidence interval|error bars?|standard error)\b,0,0,0
+repeat,±|\+/-,0,0,0
+repeat,\brandom seeds?\b,0,0,0
+cue_release,\b(open[- ]source|toolkit|library|package|framework|software|platform|plugin|interface|instrument|application)\b,0,0,0
+cue_release_verb,\b(present\w*|introduc\w*|releas\w*|provid\w*|develop\w*|available|open[- ]source)\b,0,0,0
+cue_process,\b(aesthetic\w*|philosoph\w*|conceptual|perception|artistic|creative process|compositional (lens|approach|process)|metaphor\w*|poetic|speculat\w*|perspective|quantum art)\b,0,0,0
+cue_impl,\b(implement\w*|experiment\w*|simulat\w*|IBM|Qiskit|PennyLane|Cirq|D-?Wave|hardware|quantum computer|generated|demonstrat\w*|case study|proof[- ]of[- ]concept|prototype)\b,0,0,0

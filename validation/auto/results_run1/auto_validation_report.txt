@@ -1,0 +1,47 @@
+Automated coding report  |  papers coded: 61  |  lexicon v1.1
+Implementation controls: 55/55 synthetic documents coded exactly as specified.
+Corpus recall check against the independent seed list: retrieved 16/16, passed screening 16/16.
+
+[1] Default specification: distributions
+  primary_category      1: 7  2: 23  3: 29  5: 2
+  comparative_language  0: 44  1: 17
+  comparative_evidence  0: 41  1: 10  2: 10
+  claim slippage, broad (implied or explicit language, evidence <= 1): 11/61 = 18%  (95% Wilson CI 10-29%)
+  claim slippage, strict (explicit language, evidence <= 1): 0/61 = 0%  (95% Wilson CI 0-6%)
+  justified comparative claim (language >= 1, evidence = 3): 0/61 = 0%  (95% Wilson CI 0-6%)
+
+[2] Specification stability (10 specifications treated as raters)
+  variable              Krippendorff alpha [95% CI]   
+  primary_category       0.981 [0.953, 1.000]  (nominal)
+  comparative_language   0.882 [0.841, 0.920]  (ordinal)
+  comparative_evidence   0.929 [0.863, 0.986]  (ordinal)
+  slippage               0.774 [0.649, 0.860]  (nominal)
+  slippage_explicit       n/a (no variation)  (nominal)
+
+  Agreement with the default specification, and slippage prevalence per specification:
+  specification              language evidence category slip. broad slip. strict
+  default                        100%     100%     100%         18%           0%
+  baseline_strict                100%      89%      97%         26%           0%
+  window_2                       100%     100%     100%         18%           0%
+  window_5                       100%     100%     100%         18%           0%
+  language_abstract_only          80%     100%     100%          5%           0%
+  no_negation_filter              97%     100%     100%         21%           0%
+  no_hedge_filter                100%     100%     100%         18%           0%
+  zone_narrow                    100%      98%     100%         18%           0%
+  zone_wide                      100%      95%     100%         15%           0%
+  strict_and_window_2            100%      89%      97%         26%           0%
+
+[3] Lexicon jackknife (91 single-pattern removals)
+  removals that change at least one slippage decision: 11/91
+  largest number of slippage decisions changed by one removal: 5 of 61
+  'fragile' papers (slippage decision depends on a single pattern): 15/61
+     2201.10557: adv_term: \bspeed-?\s?ups?\b
+     2204.11775: adv_term: \bspeed-?\s?ups?\b
+     2503.00205: adv_term: \bspeed-?\s?ups?\b
+     2112.01646: adv_term: \bout-?perform\w*
+     2006.13849: adv_term: \bfaster than\b
+     2201.01681: adv_term: \bfaster than\b
+     2510.13256: adv_term: \bsuperior (to|performance)\b
+     2005.05832: negation: \b(not|no|never|neither|nor|cannot|without|fail\w*)\b
+     2308.00697: negation: \b(not|no|never|neither|nor|cannot|without|fail\w*)\b
+     2604.20882: baseline_named: \bmarkov (chain|model)s?\b
