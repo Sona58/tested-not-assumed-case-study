@@ -1,0 +1,61 @@
+id,published,title,passed_topic_gate
+1501.06728,2015-01-27,Experimental characterisation of nonlocal photon superfluids,True
+1511.04194,2015-11-13,Self-testing in parallel,False
+1705.06649,2017-05-18,Rigidity of the magic pentagram game,True
+1706.02653,2017-06-08,Classical vs. quantum communication in XOR games,True
+1706.03419,2017-06-11,Improved reversible and quantum circuits for Karatsuba-based integer multiplication,True
+1711.11480,2017-11-30,Quantum Prisoners' Dilemma under Enhanced Interrogation,True
+1802.08116,2018-02-22,Demonstration of Bayesian quantum game on an ion trap quantum computer,True
+1804.01082,2018-04-03,Classical Verification of Quantum Computations,False
+1804.08417,2018-04-16,A Simple game simulating quantum measurements of qubits,True
+1807.06950,2018-07-12,Analysing the efficiency of partially entangled states in Vaidman's-type games and its applications in Quantum Secret Sharing,True
+1810.11806,2018-10-28,Implementation and Security Analysis of Practical Quantum Secure Direct Communication,False
+1902.05217,2019-02-14,Classical zero-knowledge arguments for quantum computations,False
+1907.04073,2019-07-09,Quantum state transfer via acoustic edge states in a 2D optomechanical array,False
+2005.10327,2020-05-20,A quantum procedure for map generation,True
+2007.15046,2020-07-29,Quantum Algorithm for Online Convex Optimization,False
+2011.08120,2020-11-16,Routed quantum circuits,False
+2011.12342,2020-11-24,Quantization of Blackjack: Quantum Basic Strategy and Advantage,True
+2012.01847,2020-12-03,String Diagram Rewrite Theory I: Rewriting with Frobenius Structure,False
+2012.06915,2020-12-12,Nonclassical rules in quantum games,True
+2102.12117,2021-02-24,"Comment on ""Regularizing the MCTDH equations of motion through an optimal choice on-the-fly (i.e., spawning) of unoccupied single-particle functions"" [D. Mendive-Tapia, H.-D. Meyer, J. Chem. Phys. 153, 234114 (2020)]",False
+2110.08973,2021-10-18,Tight Bounds on the Spooky Pebble Game: Recycling Qubits with Measurements,True
+2111.07881,2021-11-11,"Quantum Computation, Data Science, and Bell games",True
+2201.09361,2022-01-23,Quantum Expectation Transformers for Cost Analysis,False
+2201.10263,2022-01-25,Quantum Anomaly Detection with a Spin Processor in Diamond,True
+2207.07647,2022-07-15,Demonstration of algorithmic quantum speedup,False
+2207.09356,2022-07-19,Playing Mastermind on quantum computers,False
+2208.03441,2022-08-06,Conservation of correlation in measurement underlying the violation of Bell inequalities and a game of joint mapping,True
+2212.05436,2022-12-11,Gaussian breeding for encoding a qubit in propagating light,False
+2212.06636,2022-12-13,Categorical Tools for Natural Language Processing,True
+2212.10885,2022-12-21,Strength of the nonlocality of two-qubit entangled state and its applications,True
+2303.02080,2023-03-03,Nonlocality under Computational Assumptions,True
+2307.04786,2023-07-10,Combining contextuality and causality: a game semantics approach,False
+2310.14056,2023-10-21,"With a Few Square Roots, Quantum Computing is as Easy as Π",False
+2311.11313,2023-11-19,Symbolic Execution for Quantum Error Correction Programs,False
+2311.13679,2023-11-22,Parity vs. AC0 with simple quantum preprocessing,False
+2402.00504,2024-02-01,Correlated Optical Convolutional Neural Network with Quantum Speedup,False
+2402.12246,2024-02-19,Unconditional quantum magic advantage in shallow circuit computation,True
+2403.02659,2024-03-05,Quantum Advantage: A Single Qubit's Experimental Edge in Classical Data Storage,True
+2403.05502,2024-03-08,Quantum bounds for compiled XOR games and $d$-outcome CHSH games,True
+2408.04725,2024-08-08,Counter Denial of Service for Next-Generation Networks within the Artificial Intelligence and Post-Quantum Era,False
+2410.06429,2024-10-08,A QUBO Formulation for the Generalized LinkedIn Queens and Takuzu/Tango Game,False
+2410.22261,2024-10-29,Proto-Quipper with Reversing and Control,False
+2412.14639,2024-12-19,A Shapley Value Estimation Speedup for Efficient Explainable Quantum AI,True
+2412.17229,2024-12-23,Quantum Simulation of Dynamical Transition Rates in Open Quantum Systems,False
+2502.09249,2025-02-13,Space-Efficient Quantum Error Reduction without log Factors,False
+2503.14081,2025-03-18,The logic of quasi MV star algebras,False
+2504.01558,2025-04-02,Scalable Equivalence Checking and Verification of Shallow Quantum Circuits,False
+2505.05994,2025-05-09,Lifting the maximally-entangledness assumption in robust self-testing for synchronous games,True
+2509.02947,2025-09-03,Zero-Error Nash Equilibrium: Harnessing Nonlocal Correlation in Incomplete Information Games,True
+2510.05032,2025-10-06,One rig to control them all,False
+2510.08432,2025-10-09,Parallel Spooky Pebbling Makes Regev Factoring More Practical,True
+2511.11008,2025-11-14,Unconditional and exponentially large violation of classicality,True
+2601.14501,2026-01-20,AQUA: an Agile Process to Develop Quantum Annealing Applications,False
+2603.13626,2026-03-13,Quantum contextuality with mixed states of 1D symmetry-protected topological order,True
+2604.07451,2026-04-08,Operational criteria for quantum advantage in latency-constrained nonlocal games,True
+2606.06456,2026-06-04,Quantum element-wise transforms,False
+2609.01762,2026-09-01,Synthesis of Compact and Expressive Quantum-Circuit Optimizations,False
+2609.33188,2026-09-27,Nash Equilibrium from Quantum-Field Entanglement,True
+2611.15663,2026-11-11,Exact Mixed-Locality Encodings for Resource-Constrained QAOA,False
+2611.27251,2026-11-20,"Stinespring's Dilation, Universal-NOT, and Limitations of Quantum Uncoupled Learning",True

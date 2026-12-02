@@ -1,0 +1,50 @@
+Held-out evaluation of coder v1.2 | papers with usable text: 60 | from LaTeX source: 52
+
+[C4] Creative-domain density gate (terms per 1000 words)
+  threshold >= 1: 40/60 papers pass
+  threshold >= 3: 30/60 papers pass   <- pre-specified
+  threshold >= 5: 22/60 papers pass
+  papers analysed (gated): 30
+
+[Coder output, v1.2 (descriptive only; NOT an estimate for the literature)]
+  comparative_language  0: 22  1: 6  2: 2
+  comparative_evidence  0: 27  1: 3
+  primary_category      1: 14  2: 13  3: 3
+  broad slippage 8/30, strict 2/30, justified 0/30
+  agreement v1.1 vs v1.2: language 67%, evidence 97%
+
+[C2] Convergent validity: text-based evidence (v1.2) vs table-based structural evidence
+  papers with LaTeX source and >= 1 table: 13; exact agreement 85%; weighted kappa 0.00
+  confusion (rows = text evidence 0-3, columns = table evidence 0-3):
+table   0
+text     
+0      11
+1       2
+
+[C3] Stability across ten specifications (v1.2)
+  primary_category      alpha 1.000 [1.000, 1.000]
+  comparative_language  alpha 0.946 [0.884, 1.000]
+  comparative_evidence  alpha 1.000 [1.000, 1.000]
+
+[C1] Metamorphic verification on 75 held-out language and 3 evidence sentences
+  citation marker added -> 0                     v1.1    0/70   v1.2   67/68
+  citation marker added -> <= 1                  v1.1     1/1   v1.2     1/1
+  classical -> conventional (invariance)         v1.1   23/23   v1.2   22/22
+  cost unit + repeats adjacent -> 3              v1.1     1/1   v1.2     1/1
+  cost unit + repeats far away -> stays 2        v1.1     1/1   v1.2     1/1
+  disclaimer added -> 0                          v1.1    0/70   v1.2   67/68
+  framed as others' claim -> 0                   v1.1    0/70   v1.2   68/68
+  hedge added -> not higher, <= 1                v1.1   70/70   v1.2   68/68
+  line-break hyphenation (invariance)            v1.1     9/9   v1.2     8/8
+  moved within intro (invariance)                v1.1   70/70   v1.2   68/68
+  moved within zone (invariance)                 v1.1     1/1   v1.2     1/1
+  negation inserted -> 0                         v1.1   70/70   v1.2   68/68
+  negation inserted -> <= 1                      v1.1     0/1   v1.2     1/1
+  upper case (invariance)                        v1.1   69/71   v1.2   68/69
+  whitespace noise (invariance)                  v1.1   71/71   v1.2   69/69
+  v1.2 invariance tests overall: 99.6%
+
+=== Pre-specified criteria ===
+  C1 verification (invariance >= 95%): PASS
+  C2 convergent validity (weighted kappa >= 0.6, n >= 15): NOT EVALUABLE
+  C3 stability (alpha >= 0.8 for language and evidence): PASS

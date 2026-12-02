@@ -4,10 +4,7 @@
     python run_all.py --demo      # offline smoke test on synthetic documents (not results)
     python run_all.py             # full run: retrieves arXiv papers, extracts text, codes, robustness analyses
 
-Outputs (written to the current folder): `auto_validation_report.txt` (the numbers for the paper),
-`auto_audit_trace.jsonl` (the sentence behind every decision), `auto_coding_summary.csv`,
-`auto_specification_ratings.csv`, `auto_jackknife.csv`, and `corpus/` (manifest, recall check, full-text log with
-SHA-256 of every PDF, raw API pages).
+Outputs (written to the current folder): `auto_validation_report.txt` (the numbers for the paper), `auto_audit_trace.jsonl` (the sentence behind every decision), `auto_coding_summary.csv`, `auto_specification_ratings.csv`, `auto_jackknife.csv`, and `corpus/` (manifest, recall check, full-text log with SHA-256 of every PDF, raw API pages).
 
 | File | Role |
 |---|---|
@@ -31,3 +28,9 @@ v1.1 (`lexicon.py`, `coder.py`) is frozen exactly as pre-registered for run 1. v
 | `selftest_heldout.py` | plumbing test on a synthetic corpus (not results) |
 | `HELDOUT_PROTOCOL.md` | the protocol to deposit with a time stamp BEFORE the held-out run |
 | `audit_*.csv` | the authors' audit of run 1 (the only human-judgement step; labels are public) |
+
+## Results stored in the repository
+| Folder | Content |
+|---|---|
+| `results_run1/` | corpus run 1 (coder v1.1): codes, audit trail, specifications, jackknife |
+| `results_heldout_run/` | held-out run of v1.2 (protocol first); read `ANALYSIS_NOTES.md` |

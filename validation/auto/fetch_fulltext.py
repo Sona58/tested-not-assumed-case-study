@@ -17,7 +17,9 @@ def download(url, dest):
 
 def extract(path):
     r = PdfReader(path)
-    return "\n".join((p.extract_text() or "") for p in r.pages), len(r.pages)
+    txt = "\n".join((p.extract_text() or "") for p in r.pages)
+    txt = txt.encode("utf-8", "replace").decode("utf-8")      # lone surrogate characters made some PDFs unwritable (UnicodeEncodeError)
+    return txt, len(r.pages)
 
 
 def abstract_from_text(txt):

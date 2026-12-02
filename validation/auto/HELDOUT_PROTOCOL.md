@@ -1,9 +1,7 @@
 # Held-out test of coder v1.2: protocol (to be deposited with a time stamp BEFORE the held-out corpus is retrieved)
 
 ## Why a held-out test
-Coder v1.2 was derived from the audit of corpus run 1 (the errors we found there). It therefore cannot be evaluated on
-run 1. It is evaluated on papers that were not retrieved in run 1. v1.1 stays frozen; v1.2 is frozen at the moment of
-this deposit (files `lexicon_v12.py`, `coder_v12.py`, `latex_source.py`, `metamorphic_tests.py`, `run_heldout.py`).
+Coder v1.2 was derived from the audit of corpus run 1 (the errors we found there). It therefore cannot be evaluated on run 1. It is evaluated on papers that were not retrieved in run 1. v1.1 stays frozen; v1.2 is frozen at the moment of this deposit (files `lexicon_v12.py`, `coder_v12.py`, `latex_source.py`, `metamorphic_tests.py`, `run_heldout.py`).
 
 ## What is measured, and where ground truth comes from (no human labelling)
 | Criterion | Measure | Ground truth | Pre-specified threshold |
@@ -13,13 +11,10 @@ this deposit (files `lexicon_v12.py`, `coder_v12.py`, `latex_source.py`, `metamo
 | C3 stability | Krippendorff's alpha across ten specifications, for comparative language and evidence | n/a | >= 0.80 for both |
 | C4 topic gate | share of papers with >= 3 creative-domain terms per 1000 words (1 and 5 as sensitivity) | full text | reported only |
 
-The negation, citation, background and disclaimer metamorphic tests are reported as verification of the rule changes
-(they are not independent of v1.2's design). Prevalence of claim slippage is not interpreted.
+The negation, citation, background and disclaimer metamorphic tests are reported as verification of the rule changes (they are not independent of v1.2's design). Prevalence of claim slippage is not interpreted.
 
 ## Fixed in advance
-Query and screening: `build_corpus_heldout.py` (seed 2027, at most 60 papers, run-1 records excluded). Gate threshold: 3 per
-1000 words. All thresholds above. If a criterion fails, it is reported as failed; no rule is changed and the test repeated
-on the same papers. A later revision (v1.3) would need a new held-out corpus.
+Query and screening: `build_corpus_heldout.py` (seed 2027, at most 60 papers, run-1 records excluded). Gate threshold: 3 per 1000 words. All thresholds above. If a criterion fails, it is reported as failed; no rule is changed and the test repeated on the same papers. A later revision (v1.3) would need a new held-out corpus.
 
 ## Steps
 1. Deposit this protocol and the v1.2 files on Zenodo/OSF; note DOI and date.
